@@ -36,6 +36,7 @@ public class SumAvg1D {
 		double avg = sum /(double) n ;   //arr.length also instead of n
 		System.out.println("\n Sum of array elemnts is "+sum);
 		System.out.println("Average of array elemnts is "+avg);
+		System.out.println("Added this print in gitHub, so version cahnges  for original SRC");
 	}
 
 }
